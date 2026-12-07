@@ -1,0 +1,24 @@
+{
+  "name": "openapi-to-mcp-server-compiler-starter",
+  "version": "1.0.0",
+  "description": "Compile OpenAPI 3.0 / Swagger REST specs into Model Context Protocol (MCP 2025-06-18) JSON-RPC 2.0 tool schemas for Claude, Cursor, Gemini & Antigravity.",
+  "type": "module",
+  "main": "src/schemaInspector.mjs",
+  "scripts": {
+    "demo": "node examples/inspect-petstore.mjs",
+    "test": "node --test test/inspector.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "openapi",
+    "swagger",
+    "mcp-server",
+    "claude",
+    "cursor",
+    "json-rpc",
+    "ai-agents",
+    "typescript"
+  ],
+  "license": "MIT"
+}
