@@ -1,7 +1,7 @@
 # OpenAPI 3.0 to Model Context Protocol (MCP) Server Compiler
 
 [![Live Interactive Compiler Demo](https://img.shields.io/badge/Live_Demo-Try_in_Browser-38bdf8?style=for-the-badge)](https://holok1815-s-04.github.io/engineering-demos/#mcp)
-[![Get Full Production Kit on Gumroad](https://img.shields.io/badge/Gumroad-Get_Full_Production_Kit_($59)-ff90e8?style=for-the-badge)](https://holok1815-s-04.github.io/engineering-demos/#mcp)
+[![Get Full Production Kit on Gumroad](https://img.shields.io/badge/Gumroad-Get_Full_Production_Kit_($24)-ff90e8?style=for-the-badge)](https://holok1815-s-04.github.io/engineering-demos/#mcp)
 
 Turn any **OpenAPI 3.0 / Swagger REST specification** into a zero-dependency, production-ready **Model Context Protocol (`2025-06-18` JSON-RPC 2.0) Server** for **Claude Desktop, Cursor, Windsurf, Gemini CLI, and Google Antigravity** in seconds.
 
