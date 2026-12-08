@@ -67,3 +67,9 @@ Need to ship real MCP servers for internal enterprise microservices or client co
 
 - **[Parametric 3D CAD (`.DXF` / `.STL` / `.SVG`) & Instant CNC Quoter Engine](https://holok.gumroad.com/l/zgzmw)** — Zero-dependency CAD fabrication & BOM pricing engine for laser cutting, CNC machining, and 3D printing storefronts.
 - **[Apify Store Commercial Scrapers & Monitors](https://apify.com/fluffy_propeller)** — Production Shopify price monitors, B2B e-commerce tech stack intelligence, and WCAG 2.2 AA compliance lead finders.
+
+---
+
+## 🇯🇵 日本語版パッケージ（BOOTH公式ショップ · 日本円決済対応）
+日本語導入ドキュメント（README_JA.md）同梱の商用利用可能フルパッケージは **BOOTH** でもお求めいただけます：
+👉 **[【商用可】OpenAPI 3.0 → MCP サーバー自動生成コンパイラ v2.0 (¥1,980 JPY)](https://holok-dev.booth.pm/items/9329590)**
